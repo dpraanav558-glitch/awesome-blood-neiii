@@ -646,6 +646,13 @@
       "description": "A 3D mountain flight game about flying a mail courier, exported as a single offline HTML file."
     },
     {
+      "name": "Blood Games",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/dpraanav558-glitch/blood-games",
+      "description": "Twenty small arcade games with 100 levels each and a high score list, playable at blood-games.pranavdhabale.workers.dev."
+    },
+    {
       "name": "bloodbender",
       "category": "Programs",
       "subcategory": "Games",
