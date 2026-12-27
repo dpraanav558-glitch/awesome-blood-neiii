@@ -854,6 +854,12 @@
       "description": "Cuts polygons with holes into triangles, flat or in 3D, and extrudes them into meshes. A port of Mapbox's earcut, with a browser demo."
     },
     {
+      "name": "blood-finance",
+      "category": "Libraries",
+      "url": "https://github.com/dpraanav558-glitch/blood-finance",
+      "description": "Works out loans, interest, returns, bonds and leases, and prints every step of each result."
+    },
+    {
       "name": "blood-font-raster",
       "category": "Libraries",
       "url": "https://github.com/adonm/blood-font-raster",
